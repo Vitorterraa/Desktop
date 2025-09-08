@@ -1,0 +1,31 @@
+.clockContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 120px; /* altura ajustável, maior que só o header */
+  background: linear-gradient(135deg, #6a11cb, #8e2de2); /* Roxo degradê */
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+
+  margin: 20px auto;
+  padding: 16px;
+}
+
+.clockTime {
+  font-size: 36px;
+  font-family: monospace;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.clockDate {
+  font-size: 16px;
+  font-weight: 500;
+  color: #f0f0f0;
+  margin-top: 6px;
+  text-transform: capitalize; /* deixa 'segunda-feira' bonitinho */
+}
